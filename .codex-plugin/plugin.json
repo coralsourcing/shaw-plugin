@@ -1,0 +1,12 @@
+{
+  "name": "shaw",
+  "version": "1.0.0",
+  "description": "Connect ChatGPT and Codex to Shaw: search the Template Code Library with per-page LOC credit pricing, pull HTML/CSS code permanently, apply your Brand Kit, and import emails directly to Klaviyo.",
+  "author": {
+    "name": "Shaw",
+    "email": "jeremy@shaw.ai",
+    "url": "https://shaw.ai"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
