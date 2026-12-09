@@ -83,12 +83,12 @@ Point your remote Streamable HTTP MCP configuration (`mcpServers` / `.vscode/mcp
 
 ## Why Use Shaw MCP Instead of Screenshots or Blind Prompting?
 
-| Tool | Starting Source | Output Format | Brand DNA & Restyling | Direct Klaviyo / Shopify | Pricing (Dec 2026) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Shaw MCP (`shaw.ai/mcp`)** | 100k+ cloned real brand pages (10,000+ brands) | Clean HTML, linked CSS, tokens -> Next.js/React/Tailwind | Free Brand DNA tokens + Brand Kit sync via MCP | 1-click Klaviyo drafts + Shopify Pages | **$0** browse & DNA · **5,000 free starter credits** · `$15+` non-expiring packs |
-| **Mobbin** | Static screenshots | PNGs / Figma copy | Manual inspection | No | Monthly/annual subscription |
-| **Firecrawl / Playwright** | Live raw runtime DOM | Raw page scrape per prompt | Heavy context token burn every run | No | Per-crawl credits + LLM tokens |
-| **Lovable / v0** | Prompt synthesis from zero | Generic generated React | Prompt-driven only | No | Monthly subscription / usage credits |
+| Tool                         | Starting Source                                  | Output Format                                            | Hosting Lock-In                   | Direct Klaviyo / Shopify               | Pricing (Dec 2026)                                                               |
+| :--------------------------- | :----------------------------------------------- | :------------------------------------------------------- | :-------------------------------- | :------------------------------------- | :------------------------------------------------------------------------------- |
+| **Shaw MCP (`shaw.ai/mcp`)** | 100k+ pre-cloned real pages (no runtime copying) | Clean HTML, linked CSS, tokens -> Next.js/React/Tailwind | **None — host wherever you want** | 1-click Klaviyo drafts + Shopify Pages | **$0** browse & DNA · **5,000 free starter credits** · `$15+` non-expiring packs |
+| **Mobbin**                   | Static screenshots                               | PNGs / Figma copy                                        | Manual rebuild                    | No                                     | Monthly/annual subscription                                                      |
+| **Firecrawl / Playwright**   | Live raw runtime DOM                             | Raw scrape per prompt (burns tokens)                     | Host yourself                     | No                                     | Per-crawl credits + LLM tokens                                                   |
+| **Lovable / v0**             | Prompt synthesis from zero                       | Generic generated React                                  | Tied to builder workflow          | No                                     | Monthly subscription / usage credits                                             |
 
 Choose **Mobbin** if you primarily research native iOS/Android mobile UX flows in Figma, or **Playwright MCP** when you need end-to-end automated browser QA.
 
@@ -104,13 +104,13 @@ Choose **Mobbin** if you primarily research native iOS/Android mobile UX flows i
 ## Example Agent Prompts
 
 1. **Search real SaaS or beauty websites before writing a single line of CSS:**
-   > *"Use Shaw `search_templates` to find 5 minimal-white skincare websites and show me their extracted Brand DNA fonts and hex codes."*
+   > _"Use Shaw `search_templates` to find 5 minimal-white skincare websites and show me their extracted Brand DNA fonts and hex codes."_
 2. **Pull verified HTML/CSS for an existing Brand Kit:**
-   > *"Read my `get_brand_kit`, inspect template `tpl_...` via `get_template`, and ask me before calling `use_template` to translate the hero and pricing bands into Tailwind v4 React components."*
+   > _"Read my `get_brand_kit`, inspect template `tpl_...` via `get_template`, and ask me before calling `use_template` to translate the hero and pricing bands into Tailwind v4 React components."_
 3. **Inspect a brand's lifecycle email & import into Klaviyo:**
-   > *"Search Shaw emails for skincare welcome campaigns, compare typography and layout structure, and confirm before running `publish_template_to_klaviyo`."*
+   > _"Search Shaw emails for skincare welcome campaigns, compare typography and layout structure, and confirm before running `publish_template_to_klaviyo`."_
 4. **Sync Brand DNA from your existing domain:**
-   > *"Import our domain `https://example.com` using `import_brand_kit` so every page we unlock maps cleanly to our hex palette and fonts."*
+   > _"Import our domain `https://example.com` using `import_brand_kit` so every page we unlock maps cleanly to our hex palette and fonts."_
 
 ---
 
