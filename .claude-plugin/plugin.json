@@ -1,0 +1,12 @@
+{
+  "name": "shaw",
+  "version": "1.0.0",
+  "description": "Connect Claude to Shaw: browse the Template Code Library with per-page LOC credit pricing, unlock page HTML/CSS permanently, match your Brand Kit, and import emails to Klaviyo.",
+  "author": {
+    "name": "Shaw",
+    "email": "support@shaw.ai",
+    "url": "https://shaw.ai"
+  },
+  "homepage": "https://shaw.ai/plugin",
+  "repository": "https://github.com/coralsourcing/shaw-plugin"
+}

@@ -1,0 +1,12 @@
+runtime: remote
+name: shaw
+description: >-
+  Remote OAuth 2.1 MCP server for Shaw (shaw.ai) giving Claude Code, ChatGPT,
+  Codex, and Cursor direct access to 100k+ cloned real brand websites, apps,
+  and Klaviyo-ready emails alongside free Brand DNA tokens.
+homepage: https://shaw.ai/plugin
+repository: https://github.com/coralsourcing/shaw-plugin
+remote:
+  url: https://shaw.ai/mcp
+  transport: streamable-http
+  auth: oauth2

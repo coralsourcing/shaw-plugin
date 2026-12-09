@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "ai.shaw/shaw-mcp",
+  "title": "Shaw Template Code Library & Brand DNA MCP",
+  "description": "Search 100k+ cloned real brand websites, apps, and 4,500+ emails across 10,000+ brands, inspect Brand DNA tokens free, pull clean HTML/CSS, and import emails into Klaviyo.",
+  "version": "1.0.0",
+  "websiteUrl": "https://shaw.ai/plugin",
+  "repository": {
+    "url": "https://github.com/coralsourcing/shaw-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shaw.ai/mcp"
+    }
+  ]
+}
